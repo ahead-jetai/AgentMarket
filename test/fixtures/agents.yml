@@ -1,17 +1,17 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  name: MyString
-  sku: MyString
-  price: 1
-  image_url: MyString
-  description: MyText
+  name: Sales Agent One
+  sku: AGENT-001
+  price: 9900
+  image_url: https://example.com/agent1.jpg
+  description: A great sales agent for outreach workflows.
   category: one
 
 two:
-  name: MyString
-  sku: MyString
-  price: 1
-  image_url: MyString
-  description: MyText
+  name: Dev Agent Two
+  sku: AGENT-002
+  price: 4900
+  image_url: https://example.com/agent2.jpg
+  description: A developer tooling agent for code review.
   category: two

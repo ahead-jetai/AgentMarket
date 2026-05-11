@@ -1,9 +1,9 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  name: MyString
-  slug: MyString
+  name: Sales & Outreach
+  slug: sales-outreach
 
 two:
-  name: MyString
-  slug: MyString
+  name: Developer Tools
+  slug: developer-tools

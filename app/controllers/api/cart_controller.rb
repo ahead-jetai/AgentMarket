@@ -1,6 +1,6 @@
 class Api::CartController < ApplicationController
   def show
-    items = CartItem.includes(:agent).where(session_id: session.id.to_s)
+    items = CartItem.includes(agent: :category).where(session_id: session.id.to_s)
 
     serialized_items = items.map do |item|
       agent = item.agent
